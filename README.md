@@ -65,7 +65,7 @@ Let’s connect and build something amazing together!
 
 ## 💡 About
 
-I’m **Umema**, a passionate **Frontend Developer** exploring the world of **Full-Stack** and **AI-driven** web development.  
+I’m **Umema Sultan**, a passionate **Frontend Developer** exploring the world of **Full-Stack** and **AI-driven** web development.  
 I love writing clean, creative, and efficient code — and I’m always learning to make better, smarter apps.  
 
 ---
