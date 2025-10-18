@@ -44,14 +44,6 @@ npm run dev
 
 Now open **[http://localhost:3000](http://localhost:3000)** in your browser to view the site.  
 
----
-
-## 📸 Live Preview
-
-🔗 **[Visit My Portfolio](https://codebyumema.vercel.app)**  
-_(Replace the above link if your deployed URL is different.)_
-
----
 
 ## 📬 Contact Me
 
